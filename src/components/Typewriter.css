@@ -1,0 +1,22 @@
+/* src/components/Typewriter.css */
+.typewriter {
+  display: inline-block;
+  position: relative;
+}
+
+.cursor {
+  position: absolute;
+  right: 0;
+  color: #22d3ee; /* cyan-400 */
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
